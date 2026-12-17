@@ -1,0 +1,33 @@
+# What the Needles & Haystacks code imports beyond SlicePoser's requirements.
+# baselines/setup.sh --env installs these into a virtual environment on top of SlicePoser's.
+# Versions as tested with torch 2.6.0 (CUDA 12.4), numpy 2.4.6 and kornia 0.8.3.
+
+# imported by nh_rs2v_baseline and nh_rs2v_dataset
+pytorch-lightning==2.6.6
+yacs==0.1.8
+loguru==0.7.3
+absl-py==2.5.1
+unfoldNd==0.2.3
+nlopt==2.11.0
+pygcransac==0.1.1
+pymagsac==0.2.3
+scikit-image==0.26.0
+h5py==3.16.0
+omegaconf==2.4.0
+zstandard==0.25.0
+cupy-cuda12x==14.2.0
+joblib==1.6.0
+einops==0.8.2
+requests==2.34.2
+
+# their dependencies
+aiohappyeyeballs==2.7.1
+aiohttp==3.14.3
+aiosignal==1.4.0
+cloudpickle==3.1.2
+frozenlist==1.8.0
+imageio==2.38.1
+lazy-loader==0.6
+lightning-utilities==0.15.3
+tifffile==2026.3.3
+torchmetrics==1.9.0
