@@ -11,7 +11,7 @@ import torch.nn.functional as F
 from torch import nn
 
 FEATURES = ("anatomix", "mind", "raw")
-ANATOMIX_URL = "https://huggingface.co/neeldey/anatomix/resolve/main/anatomix-dev-vit-2d.pth"
+ANATOMIX_URL = "https://huggingface.co/neeldey/anatomix/resolve/main/anatomix-dev-2d.pth"
 STANDARDISE_EPS = 1e-3      # added to the per-pixel standard deviation of the 32 features
 
 

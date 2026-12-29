@@ -19,7 +19,8 @@ pip install -r requirements.txt
 export PYTHONPATH=src
 ```
 
-Training uses around 4GB of VRAM on a single GPU at the default batch size. The anatomix weights are downloaded on
+Training uses around 4GB of VRAM on a single GPU at the default batch size. The weights of the 2D anatomix UNet
+([`anatomix-dev-2d`](https://huggingface.co/neeldey/anatomix/blob/main/anatomix-dev-2d.pth), 126 MB) are downloaded on
 first use, or pass a local copy with `--anatomix-weights`.
 
 ## Usage
